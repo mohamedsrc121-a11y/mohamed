@@ -1,0 +1,229 @@
+body{
+   margin: 0;
+   padding: 0;
+   background-color: hsl(0, 0%, 97%)
+   
+}
+.header{
+    width: 100%;
+    height: 100%;
+    
+    
+}
+.header .headers{
+    width: 70%;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow:6px 6px 6px 6px #3831326b;
+
+    
+}
+.header h1{
+    font-size: 70px;
+    color: oklab(52.307% 0.10622 -0.25941);
+}
+.header .headers h2{
+    font-size: 30px;
+    padding: 20px;
+  
+}
+.header .headers h4{
+    font-size: 20px;
+    
+  
+}
+.header .headers .cearetenewaccount{
+    width: 100%;
+    
+
+}
+.header .headers .cearetenewaccount .myname{
+  width: 98%;
+ 
+  display: flex;
+  justify-content: space-between;
+}
+.header .headers .cearetenewaccount .myname .text1{
+    width: 34%;
+    
+    border-radius: 5px;
+    float: left;
+    padding: 15px;
+    margin-left: 10px;
+    
+     background-color:rgba(0, 0, 255, 0.135);
+}
+.header .headers .cearetenewaccount .myname .text2{
+    width: 34%;
+    padding: 10px;
+    border-radius: 5px;
+    margin-right: 15px;
+    
+    
+   background-color:rgba(0, 0, 255, 0.135);
+    
+}
+ .header .headers .cearetenewaccount .birthdaytext{
+  
+   width: 100%;
+   float: left;
+   margin-left: 30px;
+   height: 40px;
+   font-size: 30px;
+   background-color: blanchedalmond;
+   
+   
+   
+  
+ }
+ .header .headers .cearetenewaccount .birthdaytext h6{
+   
+    float: left;
+    height: 10px;
+
+     
+ 
+     
+ }
+   .header .headers .cearetenewaccount .birthday{
+    width: 100%;
+    float: left;
+    
+
+   }
+  .header .headers .cearetenewaccount .birthday .moth{
+   
+    width: 33%;
+    float: left;
+   height: 30px;
+   
+   
+  }
+    .header .headers .cearetenewaccount .birthday .day{
+   
+   
+    width: 33%;
+    float: left;
+    height: 30px;
+     
+   
+    
+  }
+    .header .headers .cearetenewaccount .birthday .year{
+   
+   
+    width: 33%;
+    float: right;
+    height: 30px;
+
+  }
+  .header .headers .cearetenewaccount .birthday .moth select{
+    width: 85%;
+    margin-left: 30px;
+    box-shadow:2px 2px 2px 2px #3831326b;
+    border-radius: 8px;
+     background-color:rgba(0, 0, 255, 0.135);
+  }
+  .header .headers .cearetenewaccount .birthday .day select{
+    width: 85%;
+    margin-left: 12px;
+    box-shadow:2px 2px 2px 2px #3831326b;
+    border-radius: 8px;
+     background-color:rgba(0, 0, 255, 0.135);
+  }
+  .header .headers .cearetenewaccount .birthday .year select{
+    width: 85%;
+    margin-right: 30px;
+    box-shadow:2px 2px 2px 2px #3831326b;
+    border-radius: 8px;
+     background-color:rgba(0, 0, 255, 0.135);
+  }
+  .header .headers .cearetenewaccount .gender{
+    width: 100%;
+  }
+   .header .headers .cearetenewaccount .gender .g{
+    float: left;
+   height: 100px;
+    width: 100%;
+   text-align: left;
+   font-size: 30px;
+   margin-left: 10px;
+   
+  
+   
+   }
+      .header .headers .cearetenewaccount .gender .g h6{
+        margin-left: 20px;
+      }
+   .header .headers .cearetenewaccount{
+    width: 100%;
+  
+   }
+    .header .headers .cearetenewaccount .gender .genders{
+        width: 100%;
+        
+    }
+    .header .headers .cearetenewaccount .gender .genders .female{
+        width: 30%;
+        
+        float: left;
+         border-radius: 8px;
+        height: 40px;
+        font-size: 25px;
+        margin-right: 25px;
+         box-shadow:2px 2px 2px 2px #3831326b;
+    border-radius: 8px;
+
+    background-color:rgba(0, 0, 255, 0.135);
+
+    }
+    .header .headers .cearetenewaccount .gender .genders .male{
+        width: 30%;
+      
+        float: left;
+          border-radius: 8px;
+        height: 40px;
+        font-size: 25px;
+         margin-right: 0px;
+          box-shadow:2px 2px 2px 2px #3831326b;
+    border-radius: 8px;
+    background-color:rgba(0, 0, 255, 0.135);
+    }
+
+     .header .headers .cearetenewaccount .gender .genders .custom{
+        width: 30%;
+        
+        float: right;
+        border-radius: 8px;
+        height: 40px;
+        font-size: 25px;
+        
+         box-shadow:2px 2px 2px 2px #3831326b;
+    border-radius: 8px;
+    background-color:rgba(0, 0, 255, 0.135);
+
+    }
+      .header .headers .cearetenewaccount .passwordandemail{
+        width: 100%;
+        
+      }
+       
+        .header .headers .cearetenewaccount .passwordandemail  input{
+        width: 90%;
+       
+        border-radius: 8px;
+        font-size: 20px;
+        font-size: 20px;
+        height: 30px;
+        margin-top: 10px;
+        height: 40px;
+         box-shadow:2px 2px 2px 2px #3831326b;
+    border-radius: 8px;
+     background-color:rgba(0, 0, 255, 0.135);
+       }
+       .header .headers .cearetenewaccount .alreadyhave{
+        margin: 20px;
+        padding: 20ppx;
+        height: 50px;
+       }
+  

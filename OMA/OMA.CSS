@@ -1,0 +1,54 @@
+body{
+    margin: 0;
+    border: 0;
+    padding: 0;
+}
+.CONTENER{
+width: 100%;
+height: 100%;
+background-color: aliceblue;
+}
+.rightcontener{
+    width:48% ;
+    background-color: aqua;
+    display: flexbox;
+    align-items: center;
+    justify-content: space-between;
+    
+
+}
+.leftcontener{
+    width: 55%;
+    height: 100%;
+    
+   
+ 
+}
+ .leftcontener .login{
+    width: 100%;
+ display: flexbox;
+ align-items: center;
+  background-color: rgb(216, 216, 253);
+    display: flexbox;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 18px;
+    border-radius: 18px;
+     padding: 10px;
+ }
+.leftcontener input{
+    width: 97%;
+    height: 40px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+
+}
+.leftcontener .create{
+    padding-top: 15px;
+    width: 100%;
+    
+    font-size: 13px;
+    
+}
